@@ -1,0 +1,95 @@
+*
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body
+{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    color: #00ff90;
+    font-family: Consolas, "Courier New", monospace;
+}
+
+canvas
+{
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top, #020b06 0, #000 55%, #000 100%);
+    cursor: crosshair;
+}
+
+.hud-overlay
+{
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    padding: 0.75rem 1rem;
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(0, 255, 144, 0.5);
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 0 15px rgba(0, 255, 144, 0.22);
+    font-size: 13px;
+    z-index: 10;
+}
+
+.hud-title
+{
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    color: #7dffbf;
+}
+
+.hud-row
+{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    flex-wrap: wrap;
+}
+
+.hud-label
+{
+    opacity: 0.8;
+    min-width: 3.5rem;
+}
+
+input[type="range"]
+{
+    accent-color: #00ff90;
+    cursor: pointer;
+}
+
+.hud-toggle-group
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.75rem;
+}
+
+.hud-toggle-group label
+{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    cursor: pointer;
+    opacity: 0.85;
+}
+
+.hud-footnote
+{
+    font-size: 0.7rem;
+    opacity: 0.6;
+    margin-top: 0.25rem;
+}
+
